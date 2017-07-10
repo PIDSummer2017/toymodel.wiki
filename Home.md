@@ -5,8 +5,8 @@ There are three directories to the Toymodel repository:
 **1. Toydata:**
 This directory contains a generator for training images containing up to four different shape types. Functionalities for altering shape type, multiplicity, and image label are included.
 
-**2. Toynet: **
+**2. Toynet:** 
 This directory contains the network architecture for different learning goals possible from the data generated.
 
-**3. Toytrain: **
+**3. Toytrain:**
 Finally, the toytrain directory contains sample network training scripts.
