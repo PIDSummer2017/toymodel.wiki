@@ -9,4 +9,4 @@ This directory contains a generator for training images containing up to four di
 This directory contains the network architecture for different learning goals possible from the data generated.
 
 **3. Toytrain:**
-Finally, the toytrain directory contains sample network training scripts.
+Toytrain contains training scripts for both softmax image classification networks and sigmoid multiclass image networks.
